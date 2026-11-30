@@ -17,6 +17,8 @@ const REGIONS = [
   },
 ];
 
+import DataCenterMap from "@/components/DataCenterMap";
+
 export default function DatacentersPage() {
   return (
     <>
@@ -24,7 +26,14 @@ export default function DatacentersPage() {
       <p className="lede" style={{ fontSize: "1.15rem", color: "var(--chrome-light)" }}>
         Explore data center locations around the world
       </p>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/globe-network.jpg"
+        alt="Earth at night with golden network connections between continents"
+        className="banner-img"
+      />
       <h2>A global perspective.</h2>
+      <DataCenterMap />
       <div className="grid">
         <div className="card">
           <p className="price">57 locations</p>
