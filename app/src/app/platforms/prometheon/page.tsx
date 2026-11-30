@@ -6,6 +6,12 @@ export default function Page() {
   return (
     <>
       <PlatformPage platform={platformById("prometheon")} />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/platform-prometheon.jpg"
+        alt="Many streams of light converging into a single golden flame — Prometheon SI orchestration"
+        className="banner-img"
+      />
       <section>
         <h2>Call for creation, from here</h2>
         <p>
