@@ -12,6 +12,12 @@ export default function Page() {
         </p>
         <p className="tagline">Powering human achievement.</p>
       </section>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/world-orbit.jpg"
+        alt="Earth from orbit over North America at night, with the Chicago district glowing gold among the city lights"
+        className="banner-img"
+      />
       <WorldEmbed />
       <section>
         <h2>World scope — what is live, stated plainly</h2>
