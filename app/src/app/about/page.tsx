@@ -16,6 +16,12 @@ export default function AboutPage() {
           </li>
         ))}
       </ul>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/prometheon-flame.jpg"
+        alt="A golden flame of knowledge above a world map of glowing points"
+        className="banner-img"
+      />
       <p>
         The idea is simple to state and strict in practice: instead of a
         separate account and a separate app for every model and every agent
