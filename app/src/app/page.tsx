@@ -36,6 +36,13 @@ export default function Home() {
         </p>
       </section>
 
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/hero-prometheon.jpg"
+        alt="The Prometheon flame rising over a world of network lights"
+        className="banner-img"
+      />
+
       <h2>Product Info</h2>
       <div className="grid">
         <div className="card">
@@ -79,6 +86,13 @@ export default function Home() {
         </div>
       </div>
 
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/hero-datacenter.jpg"
+        alt="A dark, futuristic data center corridor lit in gold"
+        className="banner-img"
+      />
+
       <h2>The Platforms</h2>
       <div className="grid">
         {PLATFORMS.map((p) => (
@@ -110,6 +124,12 @@ export default function Home() {
         Output Generator serves and verifies the result.{" "}
         <Link href="/process">Read the full process</Link>.
       </p>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/routing-network.jpg"
+        alt="A glowing golden routing network branching across a black field"
+        className="banner-img"
+      />
 
       <h2>Subscription Packages</h2>
       <PricingCards />
