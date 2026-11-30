@@ -11,6 +11,12 @@ export default function SubscribePage() {
         platform charge earns 15% off the platform charge. Usage is never
         discounted.
       </p>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/subscribe-tiers.jpg"
+        alt="An ascending staircase of eight glowing golden steps rising into light"
+        className="banner-img"
+      />
       <PricingCards />
       <h2>Free trial first</h2>
       <p>
