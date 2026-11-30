@@ -46,6 +46,12 @@ export default function ProcessPage() {
         alt="Prometheon SI Workflow Map v1.00"
         className="workflow-map"
       />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/process-flow.jpg"
+        alt="A glowing pipeline of gates and stages carrying a single stream of golden light from left to right"
+        className="banner-img"
+      />
       {STEPS.map((s) => (
         <section key={s.title}>
           <h2>{s.title}</h2>
