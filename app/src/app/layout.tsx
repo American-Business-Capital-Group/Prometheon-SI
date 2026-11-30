@@ -66,7 +66,7 @@ export default function RootLayout({
             Prometheon SI is a product of the American Business Capital
             Group, Inc.
           </p>
-          <p className="version-line">v1.00</p>
+          <p className="version-line">v1.01</p>
           <p className="version-line">
             Artificial Intelligence Designed Exclusively by the American Business Capital Group, Inc. © 2026 All Rights Reserved
           </p>
