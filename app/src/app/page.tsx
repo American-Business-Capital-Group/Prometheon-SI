@@ -93,10 +93,19 @@ export default function Home() {
         className="banner-img"
       />
 
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/Badge-Light-Branded.gif"
+        alt="Prometheon SI badge — animated light emblem"
+        className="hero-gif"
+      />
+
       <h2>The Platforms</h2>
       <div className="grid">
         {PLATFORMS.map((p) => (
           <div className="card" key={p.id}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="card-badge" src={p.badge} alt={`${p.name} badge`} />
             <h3>{p.label}</h3>
             <p>{p.tagline}</p>
             <p>
@@ -106,6 +115,19 @@ export default function Home() {
           </div>
         ))}
       </div>
+
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/macro-systems.png"
+        alt="Prometheon SI — all macro systems"
+        className="banner-img"
+      />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/flame-light-branded.jpg"
+        alt="Prometheon SI flame — light series"
+        className="banner-img"
+      />
 
       <h2>Our Process</h2>
       <div className="pipeline">

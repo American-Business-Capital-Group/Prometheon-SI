@@ -217,3 +217,36 @@ th { color: var(--flame-gold); font-family: var(--font-cinzel), serif; }
 .photo-grid img { width: 100%; height: auto; display: block; border: 1px solid var(--deep-gold); border-radius: 6px; }
 .photo-grid figcaption { color: var(--muted, #9a8f7a); font-size: 0.9rem; margin-top: 0.5rem; }
 @media (max-width: 640px) { .photo-grid { grid-template-columns: 1fr; } }
+
+/* ---------- Chat control bar + platform samples (v1.02) ---------- */
+.ctl-bar { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; }
+.ctl-chip-wrap { position: relative; }
+.ctl-chip { display: inline-flex; gap: 0.35rem; align-items: baseline; background: #17181a; color: var(--flame-gold); border: 1px solid var(--deep-gold); border-radius: 999px; padding: 0.28rem 0.65rem; cursor: pointer; font-size: 0.8rem; white-space: nowrap; }
+.ctl-chip:hover { background: #23201a; }
+.ctl-chip-name { color: var(--muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.ctl-chip.tune-on { border-color: var(--flame-gold); }
+.ctl-menu { position: absolute; bottom: calc(100% + 0.35rem); left: 0; z-index: 40; min-width: 210px; max-height: 300px; overflow-y: auto; background: #121316; border: 1px solid var(--deep-gold); border-radius: 8px; padding: 0.3rem; box-shadow: 0 10px 30px rgba(0,0,0,0.55); }
+.ctl-item { display: block; width: 100%; text-align: left; background: none; border: none; color: inherit; padding: 0.35rem 0.55rem; border-radius: 5px; cursor: pointer; font-size: 0.85rem; }
+.ctl-item:hover { background: #23201a; }
+.ctl-item.sel { color: var(--flame-gold); background: #1d1a13; }
+.ctl-tune { min-width: 240px; }
+.ctl-tune-label { margin: 0.45rem 0.55rem 0.15rem; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.sample-box { border: 1px solid var(--deep-gold); border-radius: 8px; padding: 1rem 1.25rem; background: #12100c; margin: 1.25rem 0; max-width: 720px; }
+.sample-box h3 { margin-top: 0; color: var(--flame-gold); }
+.sample-turn { margin: 0.6rem 0; }
+.sample-turn .who { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+.sample-turn p { margin: 0.2rem 0 0; }
+.sample-route { font-size: 0.8rem; color: var(--muted); }
+.platform-logo { display: block; width: min(520px, 90%); height: auto; margin: 0.5rem 0 1rem; }
+.card-logo { display: block; width: 100%; height: auto; margin-bottom: 0.6rem; }
+.hero-gif { display: block; width: min(560px, 92%); height: auto; margin: 1.25rem auto; border-radius: 8px; }
+.sample-logo { width: min(360px, 85%); margin-top: 0.8rem; }
+.sample-gif { display: block; width: min(420px, 90%); height: auto; margin-top: 0.8rem; border-radius: 8px; }
+.chat-platform-logo { display: block; height: 30px; width: auto; max-width: 300px; object-fit: contain; object-position: left center; margin-bottom: 0.5rem; }
+.conv-logo { display: block; height: 18px; width: auto; max-width: 170px; object-fit: contain; object-position: left center; margin-bottom: 0.2rem; }
+.badge-img { display: block; width: min(300px, 80%); height: auto; margin: 1rem 0; border-radius: 8px; }
+
+/* ---------- Platform badge tiles (v1.03) ---------- */
+.platform-badge { display: block; width: min(340px, 82%); height: auto; margin: 0.5rem 0 1rem; border-radius: 14px; }
+.card-badge { display: block; width: 100%; height: auto; margin-bottom: 0.6rem; border-radius: 10px; }
+.badge-angled { display: block; width: min(460px, 92%); height: auto; margin: 1.25rem 0 0.4rem; border-radius: 8px; }

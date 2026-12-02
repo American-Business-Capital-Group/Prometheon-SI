@@ -12,10 +12,30 @@ export default function AboutPage() {
       <ul>
         {PLATFORMS.map((p) => (
           <li key={p.id}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="conv-logo" src={p.logo} alt={`${p.name} logo`} />
             <Link href={p.href}>{p.label}</Link> — {p.tagline}
           </li>
         ))}
       </ul>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/platform-banner.jpg"
+        alt="Prometheon SI and its five sister platforms — Legacy Agents SI, Lampas SI, Ignis, AI Civilization, and Pyr Neural Network"
+        className="banner-img"
+      />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/hero-torch.jpg"
+        alt="The Prometheon torch — light carried forward"
+        className="banner-img"
+      />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/badge-light-branded.jpg"
+        alt="Prometheon SI badge — light series"
+        className="badge-img"
+      />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/prometheon-flame.jpg"
